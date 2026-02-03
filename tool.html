@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"  
+        content="width=device-width initial-scale=1.0">
+        <title> zena's yarn creations</title>
+    </head>
+    <header>
+        <h1 align="center"><u>Crochet Tools & Resources</u></h1><br><hr>
+        <table border="0" cellspacing="8px" cellpadding="8px" width="100%">
+            <tr>
+              <td><img src="https://r2.erweima.ai/i/CxP6jj9ZTmOek6mROUd_0g.png" width="40%"></td>
+                <td><a href="index.html">home</a></td>
+                <td><a href="tool.html">tool</a></td>
+                <td><a href="written pattern.html">written pattern</a></td>
+                <td><a href="video tutorial.html">video tutorial</a></td>
+                <td><a href="store.html">store</a></td>
+            </tr>
+        </table>
+    </header><br><hr>
+    <style>
+ header img{
+        border-radius: 50%;
+        width: 100px;
+    }
+     a:link{
+        color: black;
+    }
+    a:hover{
+        color:chocolate;
+    }
+     p{
+        font-size:large;
+        font-weight:bolder;
+        font-style: italic;
+        font-family:Arial Narrow Bold;
+        color:black;
+    }
+    table{
+        font-style: italic;
+        background-color:goldenrod; 
+        font-family:Verdana;
+        font-weight: bold;
+        font-size: large;
+         padding: 10px;
+         word-spacing: 30%;
+    }
+    input{
+        background-color: rgb(255, 196, 0);
+    }
+    form{
+        opacity: 65%;
+        cursor: pointer; 
+        background: transparent;
+    }.container{
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+    
+    /* for phones */
+    @media (max-width: 600px) {
+        body{
+            font-size: 14px;
+        }
+    }
+    /* for tablets */
+    @media  (max-width: 900px) {
+        body{
+            font-size: 16px;
+        }
+    }
+    .crochet tools{
+        max-width: 400px;
+        margin: 0 auto;
+        font-family: Arial, sans-serif;
+    }
+    .tool label{
+        display: block;
+        margin-top: 10px;
+        font-weight: 600;
+    }
+    .tool select, .tool input{
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+    }
+    .tool{
+        background: #fff;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+    .tool p{
+        margin-top: 12px;
+        font-weight: 600;
+        color:#5a2a27;
+    }
+    </style>
+    <body>
+        <div class="container">
+<p> Everything you need: yarn calculators,hook converters,stitch help,and yarn substitution our tools make crocheting easier,faster and more fun.</p>
+<button type="Explore Tools" align="center">Explore:</button>
+<div class="crochet tools">
+<h2>featured tools</h2>
+<!--yarn calculator-->
+<h2>Yarn Calculator</h2>
+    <div class="tool">
+<label >project</label>
+<select id="project">
+    <option value="">select</option>
+    <option value="scarf">scarf</option>
+    <option value="sweater">sweater</option>
+    <option value="blanket">blanket</option>
+    <option value="beanie">beanie</option>
+</select>
+<label>yarn weight</label>
+<select id="yarnweight">
+    <option value="">select</option>
+    <option value="dk">DK</option>
+    <option value="worsted">worsted</option>
+    <option value="bulky">Bulky</option>
+</select><br>
+<label>stitches per 10cm</label>
+<input type="number" id="gauge">
+<p id="yarnresults"></p>
+</div>
+<!--hook size converter-->
+<div class="tool">
+    <h3>hook size converter</h3>
+
+    <label>us hook size</label>
+    <select id="hook">
+        <option value="">select</option>
+        <option value="2.25">B-1</option>
+        <option value="3.25">E-4</option>
+        <option value="5">H-8</option>
+        <option value="6">J-10</option>
+        <option value="8">L-11</option>
+        <option value="9">M-13</option>
+     </select>
+    <p id="hookresult"></p>
+</div>
+
+<!--yarn substitution-->
+<div class="tool">
+    <h3>yarn substitution tool</h3>
+    <label>orignalyarn weight</label>
+    <select id="originalyarn">
+        <option value="">select</option>
+        <option value="dk">Dk</option>
+        <option value="worsted">Worsted</option>
+        <option value="bulky">Bulky</option>
+    </select>
+
+    <label>desired yarn weight</label>
+    <select id="desiredweight">
+        <option value="">select</option>
+        <option value="dk">Dk</option>
+        <option value="worsted">Worsted</option>
+        <option value="bulky">Bulky</option>
+    </select>
+    <p id="subResult"></p>
+    </div>
+    </div>
+    <!--hat size calculator-->
+<h2 align="center">hat size Calculator</h2>
+<div class="hat calculator">
+<p>calculate stitches needed for hat based on head circumference and gauge.</p>
+<label>head circumference(cm)</label>
+<input type="number"  id="headsize" 
+value="e.g. 50"><br>
+<label for="stitches per 10cm">stitches per 10cm:</label>
+<input type="number" id="headgauge"
+ value="e.g.18"><br>
+ <p id="hatresults"></p>
+</div>
+<p><u><i>products</i></u></p>
+<ul>
+    <h3>hats</h3>
+    <li>bucket hats</li>
+    <li>ruffle hats</li>
+    <li>tote bags</li>
+    <li>shrug</li>
+    </ul>
+    <ol>
+    <h4>flowers</h4>
+    <li> rose</li>
+    <li>tulips</li>
+    <li>lavender</li>
+    <li>sunflower</li>
+</ol>
+</div>
+<script> 
+/* yarn calculator*/
+const project=
+document.getElementById("project");
+const yarnWeight=
+document.getElementById("yarnweight");
+const gauge=
+document.getElementById("gauge");
+const yarnresults=
+document.getElementById("yarnresults");
+
+function updateYarn(){
+         if (!project.value || !yarnWeight.value || !gauge.value ) {
+       yarnresults.textContent = "";
+        return;
+    }
+   const base={beanie:150,scarf:300,sweater:800,blanket:1500};
+   const weightfactors={
+       dk:1.5,
+       worsted:2,
+       bulky:2.5,}; 
+       const meters= 
+        base[project.value]*
+        weightfactors[yarnWeight.value]*(20/gauge.value);
+
+    yarnresults.textContent= 
+      `Estimated yarn needed: ${Math.round(meters)} meters.`;
+
+    }
+    project.oninput=yarnWeight.oninput=gauge.oninput=updateYarn;
+    /*head circumference calculator*/
+
+    const headsize=document.getElementById("headsize");
+    const headguage=document.getElementById("headgauge");
+    const hatresults=document.getElementById("hatresults");
+    function calculateHat(){
+        if(!headsize.value || !headguage.value){
+            hatresults.textContent="";
+            return;
+        }
+        const stitchesNeeded=(headsize.value*headguage.value)/10*0.9;
+        hatresults.innerHTML="stitches needed for hat: "+Math.round(stitchesNeeded);
+    }
+    hatresults.innerHTML=`cast on stitches based on head circumference of ${headsize.value} cm and gauge of ${headguage.value} stitches per 10 cm.`;
+    headguage.addEventListener("input",calculateHat);
+    headsize.addEventListener("input",calculateHat);
+    /*hook size converter*/
+    const hook=
+    document.getElementById("hook");
+    const hookresult=
+    document.getElementById("hookresult");
+    hook.oninput=()=>{
+        hookresult.textContent=hook.value ?
+        `Metric size: ${hook.value} mm`:
+        "";
+    };
+    /*yarn substitution tool*/
+    const original=
+    document.getElementById("originalyarn");
+    const desiredWeight=
+    document.getElementById("desiredweight");
+    const subResult=
+    document.getElementById("subResult");
+    function updateSub(){
+        if(!original.value || !desiredWeight.value){
+            subResult.textContent="";
+            return;
+        }
+        if(original.value===desiredWeight.value){
+            subResult.textContent="yarn weights match - no adjustment needed.";
+            
+        }
+        else{subResult.textContent=
+            "substitution possible.always make a swatch first!";
+            }
+
+        }
+        original.oninput=desiredWeight.oninput=updateSub;
+    </script>
+ </body>
+    <footer align="center"> 
+        <p>zena's yarn creations inspires & helps you design your next outfit/art with confidence </p>
+<p>Student Name:[Zeinabu Anjali Isaac] | Admission No.:[4676] | Class:[programming class]</p>
+<p>&copy; 2025 Zena's Yarn Creations<br>
+     crochet world. All rights Reserved</p><br>
+        <p> Follow us: on our social handlers Below.</p>
+        <!--whatsapp-->
+        <a href="https://wa.me/+254111310838" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/3670/3670051.png" alt="whatsapp" width="20">
+         </a>
+        <!--tiktok-->
+        <a href="https://tiktok.com/@..zena" target="blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/3046/3046120.png" alt="tiktok" width="20">
+</a>
+<!--instagram-->
+<a href="https://instagram.com/@zenaanjali" target="blank">
+    <img src="https://th.bing.com/th/id/R.c5ad0581106cbcc8bb6e654d08362c0a?rik=P0YoHL5nqv4JkQ&pid=ImgRaw&r=0" alt="instagram" width="20">
+</a>
+<!--phonecall-->
+<a href="tel:+254111310838">
+    <img src="https://cdn-icons-png.flaticon.com/512/724/724664.png" alt="phonecall" width="20">
+</a>
+    </footer>
+</html>

@@ -1,0 +1,73 @@
+ header img{
+        border-radius:10%;
+        width: 120px
+    }
+     .x{
+        padding:1px;
+        width:10PX;
+        display: flex;
+        flex-direction: row;
+        height: 500px;
+        justify-content: space-between;
+    }
+    .y{
+        width:1PX;
+        display: flex;
+        flex-direction: row;
+        height: 500px;
+        justify-content: space-between;
+    }
+    .z{
+        width:4PX;
+        display: flex;
+        flex-direction: row;
+        height: 500px;
+        justify-content: space-between;
+    }
+    .zz{
+        width:4PX;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        height: 500px;
+        justify-content: space-between;
+    }
+    .ZZZ{
+        width:4PX ;
+        display: flex;
+        flex-flow: row;
+        height: 300px;
+        justify-content: space-between;
+    }
+    .ZZZZ{
+        width: 4PX;
+        display: flex;
+        flex-direction: row;
+        height: 100px;
+        justify-content: space-between;
+    }
+    table{
+        font-style: italic;
+        background-color:goldenrod; 
+        font-family:Verdana;
+        font-weight: bold;
+        font-size: large;
+         padding: 10px;
+         word-spacing: 30%;
+    }
+    p.x{
+        margin: left;
+    }
+   
+    
+        table{
+        font-style: italic;
+        background-color:goldenrod; 
+        font-family:Verdana;
+        font-weight: bold;
+        font-size: large;
+    }
+     
+    input{
+        background-color: burlywood;
+    }
